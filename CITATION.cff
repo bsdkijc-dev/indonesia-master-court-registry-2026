@@ -5,11 +5,18 @@ title: "Indonesia Master Court Registry 2026"
 version: "0.9.0"
 date-released: "2026-11-17"
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
     orcid: "https://orcid.org/0000-0003-0037-497X"
-    affiliation: "Indonesian Judicial College (IJC)"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 repository-code: "https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026"
 url: "https://www.kaggle.com/datasets/judicialcollege/indonesia-master-court-registry-2026"
 license: CC-BY-4.0
 keywords: [Indonesia, judiciary, courts, open data, Mahkamah Agung, PERKUSI]
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13410482"
+    description: "Kaggle dataset: Indonesia Master Court Registry 2026 (v0.9)"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/indonesia-master-court-registry-2026"
+    description: "GitHub repository"
